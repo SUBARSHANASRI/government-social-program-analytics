@@ -1,0 +1,3 @@
+ANOVA F-statistic: 1.047
+p-value: 0.38109
+Conclusion: not statistically significant (p >= 0.05)
